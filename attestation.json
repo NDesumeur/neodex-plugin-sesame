@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.sesame",
   "repo": "NDesumeur/neodex-plugin-sesame",
-  "version": "1.3.0",
-  "sha256": "55fa30c280964e80f86911dc5273e5735c97f00c3c36ca8f61336a323c1cc60d",
-  "approvedAt": "2026-11-25T17:16:46.053Z",
+  "version": "1.3.1",
+  "sha256": "4cb67047a83c9d9084785caf89143004a1bd2104a3de36a8f547c6c71f8318e8",
+  "approvedAt": "2026-12-03T13:21:55.670Z",
   "neobase": ">=4.0.0",
-  "signature": "waYVSjrfFdg46H51iF/k3/7mv1D4fGH9jNdXEdAsPEWVnKjVW762VoCqTwyuUk0GNy6gIVmejPP8VNv+r4IICQ=="
+  "signature": "tgA7CiJWVY7UWxQzvqoJokvxZi3ck/mOY+YgyG1b+9OadHyiYOmPNlEgnXz8TIV6Thp7MNlB3dSWEzi4LzmJBA=="
 }
